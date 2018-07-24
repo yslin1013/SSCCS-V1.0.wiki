@@ -1,5 +1,5 @@
 ## Simple Smart Contract Control System: a system perspective on operating Ethereum smart contracts (SSCCS V1.0)  
-For Getting Started with Application Development based on Ethereum:  
+### For Getting Started with Application Development based on Ethereum:  
 (1) [SSCCS Introduction](https://medium.com/@alisonyslin/234fefda88f8)  
 (2) [Environment Setup](https://medium.com/@alisonyslin/b39688647283)  
 (3) [Smart Contract Deploy](https://medium.com/@alisonyslin/bd5e807ebc88)  
