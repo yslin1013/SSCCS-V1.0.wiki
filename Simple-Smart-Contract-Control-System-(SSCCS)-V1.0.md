@@ -7,7 +7,8 @@
 (5) [Code Trace & Demo](https://medium.com/@alisonyslin/b5c2df43f8c8)  
 
 ### Architecture & Technical Design  
-**Target Audience** ── Application development based on Ethereum blockchain platform for beginners  
+**Target Audience**  
+Application development based on Ethereum blockchain platform for beginners  
 
 **Problem Statement & Motivation**  
 (a) Simplify and automatize the command-line level on Ethereum  
