@@ -16,4 +16,4 @@ For Getting Started with Application Development based on Ethereum:
 (d) Use as a framework for fast development  
 
 **System Architecture**
-![System Architecture](https://drive.google.com/open?id=1Q6zNLV7ezyVNu5JfusXFI_xyrreE7-6m)
+![System Architecture](https://drive.google.com/file/d/1Q6zNLV7ezyVNu5JfusXFI_xyrreE7-6m/view)
