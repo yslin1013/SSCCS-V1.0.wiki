@@ -15,5 +15,19 @@ For Getting Started with Application Development based on Ethereum:
 (c) Hide multiple operations for specific functions or mechanisms on Ethereum  
 (d) Use as a framework for fast development  
 
-**System Architecture**
-![System Architecture](https://drive.google.com/file/d/1Q6zNLV7ezyVNu5JfusXFI_xyrreE7-6m/view)
+**System Architecture**  
+![System Architecture](https://cdn-images-1.medium.com/max/800/1*XuJLip5Nzg3_xAg8JE0NeQ.png)  
+
+**RESTful APIs Definitions**  
+![RESTful APIs Definitions](https://cdn-images-1.medium.com/max/800/1*mMN1ZLjOCQNxpknTgUMtiA.png)  
+
+**Class Diagram**  
+![Class Diagram](https://cdn-images-1.medium.com/max/800/1*3K4EYGuHswF4DKDO1CGDUA.png)  
+
+**Source File Structure**  
+![Source File Structure](https://cdn-images-1.medium.com/max/800/1*jSrNeboWmwsX5t8jf_SV6w.png)  
+
+**Procedure Flow**  
+![Procedure Flow](https://cdn-images-1.medium.com/max/800/1*a7FNYo-qjmSlyxOHW3-9kw.png)  
+
+
