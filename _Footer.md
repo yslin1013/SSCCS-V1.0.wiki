@@ -1,0 +1,1 @@
+© yslin - Simple Smart Contract Control System: a system perspective on operating Ethereum smart contracts
